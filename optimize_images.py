@@ -37,6 +37,11 @@ def optimize_images(directory, max_width=1920, quality=80):
                     # 2. Convert to WebP (Modern high-compression format)
                     target_file = os.path.splitext(full_path)[0] + ".webp"
                     
+                    # SMART CHECK: Skip if WebP already exists to prevent quality loss
+                    if os.path.exists(target_file):
+                        print(f"⏩ Skipping: {file} (Already optimized)")
+                        continue
+
                     # Ensure correct mode for WebP (RGBA for transparency support)
                     if img.mode in ("RGBA", "P"):
                          img = img.convert("RGBA")
