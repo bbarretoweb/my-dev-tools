@@ -1,0 +1,8 @@
+{
+  "tile_size": 128,
+  "anchor": "bottom-center",
+  "output": "C:/src/farm_project/farm_haven/assets/sprites/characters/player/walking_aligned.png",
+  "inputs": [
+    "C:/Users/Bruno/Pictures/walking_raw.png:8x5"
+  ]
+}
